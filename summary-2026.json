@@ -4,9 +4,9 @@
   "title": "2026年统计",
   "reportDate": "2026-12-04",
   "startDate": "2026-01-01",
-  "updatedAt": "2026/12/04 16:30",
+  "updatedAt": "2026/12/04 20:30",
   "tradingDays": 223,
-  "overallAverage": 1093.2,
+  "overallAverage": 1093.3,
   "targetSummaries": [
     {
       "code": "CSI1000",
@@ -41,12 +41,12 @@
     {
       "code": "IM",
       "name": "IM主力",
-      "latestDate": "2026-12-03",
-      "latestAmplitude": 124.8,
-      "days": 222,
-      "total": 42701,
-      "average": 192.3,
-      "hotDays": 97
+      "latestDate": "2026-12-04",
+      "latestAmplitude": 356,
+      "days": 223,
+      "total": 43057,
+      "average": 193.1,
+      "hotDays": 98
     },
     {
       "code": "IC",
@@ -61,21 +61,21 @@
     {
       "code": "IF",
       "name": "IF主力",
-      "latestDate": "2026-12-03",
-      "latestAmplitude": 33.6,
-      "days": 222,
-      "total": 16043.4,
-      "average": 72.3,
-      "hotDays": 46
+      "latestDate": "2026-12-04",
+      "latestAmplitude": 95.4,
+      "days": 223,
+      "total": 16138.8,
+      "average": 72.4,
+      "hotDays": 47
     },
     {
       "code": "IH",
       "name": "IH主力",
-      "latestDate": "2026-12-03",
-      "latestAmplitude": 23.8,
-      "days": 222,
-      "total": 8850.2,
-      "average": 39.9,
+      "latestDate": "2026-12-04",
+      "latestAmplitude": 34.6,
+      "days": 223,
+      "total": 8884.8,
+      "average": 39.8,
       "hotDays": 23
     },
     {
