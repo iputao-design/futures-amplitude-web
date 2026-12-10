@@ -2,51 +2,51 @@
   "pageName": "2026.html",
   "excelFileName": "每日振幅统计_2026.xlsx",
   "title": "2026年统计",
-  "reportDate": "2026-12-09",
+  "reportDate": "2026-12-10",
   "startDate": "2026-01-01",
-  "updatedAt": "2026/12/09 20:30",
-  "tradingDays": 226,
+  "updatedAt": "2026/12/10 16:30",
+  "tradingDays": 227,
   "overallAverage": 1093.2,
   "targetSummaries": [
     {
       "code": "CSI1000",
       "name": "中证1000",
-      "latestDate": "2026-12-09",
-      "latestAmplitude": 126.2,
-      "days": 226,
-      "total": 40795,
+      "latestDate": "2026-12-10",
+      "latestAmplitude": 189.5,
+      "days": 227,
+      "total": 40984.5,
       "average": 180.5,
-      "hotDays": 102
+      "hotDays": 103
     },
     {
       "code": "CSI500",
       "name": "中证500",
-      "latestDate": "2026-12-09",
-      "latestAmplitude": 98.5,
-      "days": 226,
-      "total": 39783.6,
-      "average": 176,
-      "hotDays": 111
+      "latestDate": "2026-12-10",
+      "latestAmplitude": 196,
+      "days": 227,
+      "total": 39979.6,
+      "average": 176.1,
+      "hotDays": 112
     },
     {
       "code": "SSE",
       "name": "上证指数",
-      "latestDate": "2026-12-09",
-      "latestAmplitude": 30.5,
-      "days": 226,
-      "total": 10984.4,
+      "latestDate": "2026-12-10",
+      "latestAmplitude": 51.1,
+      "days": 227,
+      "total": 11035.5,
       "average": 48.6,
-      "hotDays": 88
+      "hotDays": 89
     },
     {
       "code": "IM",
       "name": "IM主力",
-      "latestDate": "2026-12-09",
-      "latestAmplitude": 140.6,
-      "days": 226,
-      "total": 43651.6,
-      "average": 193.1,
-      "hotDays": 100
+      "latestDate": "2026-12-10",
+      "latestAmplitude": 220,
+      "days": 227,
+      "total": 43871.6,
+      "average": 193.3,
+      "hotDays": 101
     },
     {
       "code": "IC",
