@@ -4,7 +4,7 @@
   "title": "2026年统计",
   "reportDate": "2026-12-22",
   "startDate": "2026-01-01",
-  "updatedAt": "2026/12/22 16:30",
+  "updatedAt": "2026/12/22 20:30",
   "tradingDays": 235,
   "overallAverage": 1092.2,
   "targetSummaries": [
@@ -61,10 +61,10 @@
     {
       "code": "IF",
       "name": "IF主力",
-      "latestDate": "2026-12-21",
-      "latestAmplitude": 35,
-      "days": 234,
-      "total": 16648,
+      "latestDate": "2026-12-22",
+      "latestAmplitude": 55.4,
+      "days": 235,
+      "total": 16703.4,
       "average": 71.1,
       "hotDays": 47
     },
