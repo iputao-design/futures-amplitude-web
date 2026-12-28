@@ -4,9 +4,9 @@
   "title": "2026年12月统计",
   "reportDate": "2026-12-28",
   "startDate": "2026-12-01",
-  "updatedAt": "2026/12/28 16:30",
+  "updatedAt": "2026/12/28 20:30",
   "tradingDays": 20,
-  "overallAverage": 91.2,
+  "overallAverage": 90.6,
   "targetSummaries": [
     {
       "code": "CSI1000",
@@ -51,11 +51,11 @@
     {
       "code": "IC",
       "name": "IC主力",
-      "latestDate": "2026-12-25",
-      "latestAmplitude": 171.2,
-      "days": 19,
-      "total": 3018.4,
-      "average": 158.9,
+      "latestDate": "2026-12-28",
+      "latestAmplitude": 78,
+      "days": 20,
+      "total": 3096.4,
+      "average": 154.8,
       "hotDays": 10
     },
     {
