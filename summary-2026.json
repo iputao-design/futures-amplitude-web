@@ -4,7 +4,7 @@
   "title": "2026年统计",
   "reportDate": "2026-12-30",
   "startDate": "2026-01-01",
-  "updatedAt": "2026/12/30 16:30",
+  "updatedAt": "2026/12/30 20:30",
   "tradingDays": 241,
   "overallAverage": 1091.4,
   "targetSummaries": [
@@ -51,32 +51,32 @@
     {
       "code": "IC",
       "name": "IC主力",
-      "latestDate": "2026-12-29",
-      "latestAmplitude": 120.6,
-      "days": 240,
-      "total": 46244.4,
-      "average": 192.7,
-      "hotDays": 159
+      "latestDate": "2026-12-30",
+      "latestAmplitude": 152.6,
+      "days": 241,
+      "total": 46397,
+      "average": 192.5,
+      "hotDays": 160
     },
     {
       "code": "IF",
       "name": "IF主力",
-      "latestDate": "2026-12-29",
-      "latestAmplitude": 39.8,
-      "days": 240,
-      "total": 16890.6,
+      "latestDate": "2026-12-30",
+      "latestAmplitude": 73.8,
+      "days": 241,
+      "total": 16964.4,
       "average": 70.4,
       "hotDays": 47
     },
     {
       "code": "IH",
       "name": "IH主力",
-      "latestDate": "2026-12-29",
-      "latestAmplitude": 19.2,
-      "days": 240,
-      "total": 9278.4,
+      "latestDate": "2026-12-30",
+      "latestAmplitude": 60,
+      "days": 241,
+      "total": 9338.4,
       "average": 38.7,
-      "hotDays": 23
+      "hotDays": 24
     },
     {
       "code": "LC2610",

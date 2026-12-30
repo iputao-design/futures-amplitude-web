@@ -4,9 +4,9 @@
   "title": "2026年12月统计",
   "reportDate": "2026-12-30",
   "startDate": "2026-12-01",
-  "updatedAt": "2026/12/30 16:30",
+  "updatedAt": "2026/12/30 20:30",
   "tradingDays": 22,
-  "overallAverage": 89.8,
+  "overallAverage": 90,
   "targetSummaries": [
     {
       "code": "CSI1000",
@@ -71,12 +71,12 @@
     {
       "code": "IH",
       "name": "IH主力",
-      "latestDate": "2026-12-29",
-      "latestAmplitude": 19.2,
-      "days": 21,
-      "total": 492.4,
-      "average": 23.4,
-      "hotDays": 0
+      "latestDate": "2026-12-30",
+      "latestAmplitude": 60,
+      "days": 22,
+      "total": 552.4,
+      "average": 25.1,
+      "hotDays": 1
     },
     {
       "code": "LC2610",
