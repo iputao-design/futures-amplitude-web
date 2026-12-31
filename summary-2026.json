@@ -4,7 +4,7 @@
   "title": "2026年统计",
   "reportDate": "2026-12-31",
   "startDate": "2026-01-01",
-  "updatedAt": "2026/12/31 16:30",
+  "updatedAt": "2026/12/31 20:30",
   "tradingDays": 242,
   "overallAverage": 1091.4,
   "targetSummaries": [
@@ -51,12 +51,12 @@
     {
       "code": "IC",
       "name": "IC主力",
-      "latestDate": "2026-12-30",
-      "latestAmplitude": 152.6,
-      "days": 241,
-      "total": 46397,
+      "latestDate": "2026-12-31",
+      "latestAmplitude": 192,
+      "days": 242,
+      "total": 46589,
       "average": 192.5,
-      "hotDays": 160
+      "hotDays": 161
     },
     {
       "code": "IF",
